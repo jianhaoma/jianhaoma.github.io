@@ -8,7 +8,7 @@ nav_order: 4
 ---
 
 <!-- Course information follows the current Class 01 slides in optimization_in_AI.
-     Materials use the current Class 01–05 PDFs through deterministic momentum; later topics are tentative.
+     Materials use the current Class 01–09 lecture PDFs.
      Do not publish superseded decks or archived drafts.
      Topic groups are not individual class numbers. -->
 
@@ -38,9 +38,10 @@ convergence, conditioning, gradient noise, and the compute and memory constraint
 | Gradient descent                 | Convergence, stepsizes, conditioning, and smooth and nonsmooth problems                        | [Slides (PDF)](/assets/pdf/optimization-in-ai/Gradient_Descent.pdf)            |
 | Stochastic gradient descent      | Gradient noise, minibatches, learning-rate schedules, and convergence                          | [Slides (PDF)](/assets/pdf/optimization-in-ai/Stochastic_Gradient_Descent.pdf) |
 | Momentum (deterministic setting) | Heavy-ball dynamics, Nesterov acceleration, and first-order lower bounds                       | [Slides (PDF)](/assets/pdf/optimization-in-ai/Momentum_and_Acceleration.pdf)   |
-| Momentum (stochastic setting)    |                                                                                                |                                                                                |
-| Adaptive optimizers              | AdaGrad, RMSProp, Adam, and Muon                                                               |                                                                                |
-| Weight decay                     | L2 regularization, decoupled weight decay, and AdamW                                           |                                                                                |
+| Momentum (stochastic setting)    | Stochastic Nesterov momentum, noise averaging, and bias–variance analysis                      | [Slides (PDF)](/assets/pdf/optimization-in-ai/Stochastic_Momentum.pdf) |
+| Adaptive optimizers              | AdaGrad, RMSProp, Adam, and Muon                                                               | [Slides (PDF)](/assets/pdf/optimization-in-ai/Preconditioning_and_Adaptive_Optimizers.pdf) |
+| Weight decay                     | L2 regularization, decoupled weight decay, and AdamW                                           | [Slides (PDF)](/assets/pdf/optimization-in-ai/Weight_Decay.pdf) |
+| Large language models            | Tokenization, architectures, pretraining, scaling, post-training, and inference                | [Slides (PDF)](/assets/pdf/optimization-in-ai/Large_Language_Model_Training.pdf) |
 | Selected advanced topics         | Topics chosen based on course progress and recent developments, including second-order methods |                                                                                |
 
 </div>
